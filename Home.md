@@ -1,3 +1,3 @@
 Welcome to the hulk wiki!
 
-[Go to features](https://github.com/bwahn/hulk/wiki/Develop-features )
+[Features](https://github.com/bwahn/hulk/wiki/Develop-features )
